@@ -1926,10 +1926,10 @@
    "v3-360",
    "v3-108"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 153000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g002": {
   "theme": "Vol. 3 · Black and white",
@@ -1938,10 +1938,10 @@
    "v3-326",
    "v3-374"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 154000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g003": {
   "theme": "Vol. 3 · Bright and pale",
@@ -1950,10 +1950,10 @@
    "v3-177",
    "v3-377"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 155000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g004": {
   "theme": "Vol. 3 · Warm earth tones",
@@ -1962,10 +1962,10 @@
    "v3-338",
    "v3-260"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 156000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g005": {
   "theme": "Vol. 3 · Warm earth tones",
@@ -1974,10 +1974,10 @@
    "v3-241",
    "v3-286"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 157000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g006": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -1986,10 +1986,10 @@
    "v3-039",
    "v3-315"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 158000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g007": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -1998,10 +1998,10 @@
    "v3-227",
    "v3-228"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 159000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g008": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2010,10 +2010,10 @@
    "v3-370",
    "v3-362"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 160000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g009": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2022,22 +2022,22 @@
    "v3-308",
    "v3-256"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 161000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g010": {
   "theme": "Vol. 3 · Greenery",
   "photos": [
-   "v3-290",
    "v3-292",
+   "v3-290",
    "v3-323"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 162000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g011": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2046,10 +2046,10 @@
    "v3-107",
    "v3-279"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 163000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g012": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2058,10 +2058,10 @@
    "v3-219",
    "v3-166"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 164000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g013": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2070,10 +2070,10 @@
    "v3-168",
    "v3-365"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 165000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g014": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2082,10 +2082,10 @@
    "v3-143",
    "v3-068"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 166000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g015": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2094,10 +2094,10 @@
    "v3-065",
    "v3-001"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 167000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g016": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2106,22 +2106,22 @@
    "v3-345",
    "v3-006"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 168000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g017": {
   "theme": "Vol. 3 · Dark interiors",
   "photos": [
    "v3-058",
-   "v3-052",
-   "v3-042"
+   "v3-042",
+   "v3-052"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 169000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g018": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2130,10 +2130,10 @@
    "v3-079",
    "v3-233"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 170000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g019": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2142,22 +2142,22 @@
    "v3-078",
    "v3-275"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 171000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g020": {
   "theme": "Vol. 3 · Black and white",
   "photos": [
-   "v3-051",
    "v3-048",
+   "v3-051",
    "v3-347"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 172000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g021": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2166,10 +2166,10 @@
    "v3-110",
    "v3-248"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 173000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g022": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2178,10 +2178,10 @@
    "v3-273",
    "v3-201"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 174000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g023": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2190,10 +2190,10 @@
    "v3-274",
    "v3-109"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 175000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g024": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2202,10 +2202,10 @@
    "v3-301",
    "v3-249"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 176000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g025": {
   "theme": "Vol. 3 · Black and white",
@@ -2214,10 +2214,10 @@
    "v3-013",
    "v3-314"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 177000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g026": {
   "theme": "Vol. 3 · Black and white",
@@ -2226,10 +2226,10 @@
    "v3-299",
    "v3-310"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 178000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g027": {
   "theme": "Vol. 3 · Black and white",
@@ -2238,10 +2238,10 @@
    "v3-017",
    "v3-186"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 179000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g028": {
   "theme": "Vol. 3 · Black and white",
@@ -2250,10 +2250,10 @@
    "v3-312",
    "v3-271"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 180000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g029": {
   "theme": "Vol. 3 · Black and white",
@@ -2262,10 +2262,10 @@
    "v3-302",
    "v3-208"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 181000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g030": {
   "theme": "Vol. 3 · Black and white",
@@ -2274,10 +2274,10 @@
    "v3-213",
    "v3-245"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 182000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g031": {
   "theme": "Vol. 3 · Black and white",
@@ -2286,10 +2286,10 @@
    "v3-063",
    "v3-025"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 183000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g032": {
   "theme": "Vol. 3 · Black and white",
@@ -2298,10 +2298,10 @@
    "v3-098",
    "v3-147"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 184000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g033": {
   "theme": "Vol. 3 · Black and white",
@@ -2310,10 +2310,10 @@
    "v3-091",
    "v3-145"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 185000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g034": {
   "theme": "Vol. 3 · Black and white",
@@ -2322,10 +2322,10 @@
    "v3-276",
    "v3-050"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 186000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g035": {
   "theme": "Vol. 3 · Black and white",
@@ -2334,10 +2334,10 @@
    "v3-119",
    "v3-082"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 187000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g036": {
   "theme": "Vol. 3 · Black and white",
@@ -2346,10 +2346,10 @@
    "v3-118",
    "v3-200"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 188000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g037": {
   "theme": "Vol. 3 · Black and white",
@@ -2358,10 +2358,10 @@
    "v3-127",
    "v3-121"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 189000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g038": {
   "theme": "Vol. 3 · Black and white",
@@ -2370,10 +2370,10 @@
    "v3-178",
    "v3-126"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 190000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g039": {
   "theme": "Vol. 3 · Black and white",
@@ -2382,10 +2382,10 @@
    "v3-012",
    "v3-298"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 191000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g040": {
   "theme": "Vol. 3 · Black and white",
@@ -2394,10 +2394,10 @@
    "v3-282",
    "v3-055"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 192000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g041": {
   "theme": "Vol. 3 · Black and white",
@@ -2406,10 +2406,10 @@
    "v3-131",
    "v3-253"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 193000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g042": {
   "theme": "Vol. 3 · Black and white",
@@ -2418,10 +2418,10 @@
    "v3-192",
    "v3-346"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 194000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g043": {
   "theme": "Vol. 3 · Black and white",
@@ -2430,10 +2430,10 @@
    "v3-092",
    "v3-029"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 195000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g044": {
   "theme": "Vol. 3 · Black and white",
@@ -2442,10 +2442,10 @@
    "v3-359",
    "v3-156"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 196000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g045": {
   "theme": "Vol. 3 · Black and white",
@@ -2454,10 +2454,10 @@
    "v3-205",
    "v3-204"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 197000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g046": {
   "theme": "Vol. 3 · Black and white",
@@ -2466,10 +2466,10 @@
    "v3-183",
    "v3-075"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 198000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g047": {
   "theme": "Vol. 3 · Black and white",
@@ -2478,10 +2478,10 @@
    "v3-293",
    "v3-367"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 199000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g048": {
   "theme": "Vol. 3 · Black and white",
@@ -2490,10 +2490,10 @@
    "v3-157",
    "v3-217"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 200000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g049": {
   "theme": "Vol. 3 · Black and white",
@@ -2502,10 +2502,10 @@
    "v3-049",
    "v3-223"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 201000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g050": {
   "theme": "Vol. 3 · Black and white",
@@ -2514,10 +2514,10 @@
    "v3-190",
    "v3-319"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 202000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g051": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2526,10 +2526,10 @@
    "v3-268",
    "v3-283"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 203000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g052": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2538,10 +2538,10 @@
    "v3-318",
    "v3-086"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 204000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g053": {
   "theme": "Vol. 3 · Greenery",
@@ -2550,10 +2550,10 @@
    "v3-151",
    "v3-311"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 205000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g054": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2562,10 +2562,10 @@
    "v3-150",
    "v3-148"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 206000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g055": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2574,10 +2574,10 @@
    "v3-084",
    "v3-095"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 207000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g056": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2586,10 +2586,10 @@
    "v3-044",
    "v3-139"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 208000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g057": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2598,10 +2598,10 @@
    "v3-342",
    "v3-327"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 209000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g058": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2610,10 +2610,10 @@
    "v3-375",
    "v3-330"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 210000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g059": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2622,10 +2622,10 @@
    "v3-239",
    "v3-294"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 211000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g060": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2634,10 +2634,10 @@
    "v3-266",
    "v3-295"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 212000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g061": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2646,10 +2646,10 @@
    "v3-277",
    "v3-329"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 213000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g062": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2658,10 +2658,10 @@
    "v3-002",
    "v3-129"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 214000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g063": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2670,10 +2670,10 @@
    "v3-352",
    "v3-046"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 215000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g064": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2682,10 +2682,10 @@
    "v3-340",
    "v3-356"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 216000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g065": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2694,10 +2694,10 @@
    "v3-216",
    "v3-067"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 217000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g066": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2706,10 +2706,10 @@
    "v3-047",
    "v3-102"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 218000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g067": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2718,10 +2718,10 @@
    "v3-069",
    "v3-066"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 219000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g068": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2730,10 +2730,10 @@
    "v3-180",
    "v3-209"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 220000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g069": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2742,10 +2742,10 @@
    "v3-019",
    "v3-153"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 221000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g070": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2754,10 +2754,10 @@
    "v3-321",
    "v3-057"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 222000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g071": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2766,10 +2766,10 @@
    "v3-255",
    "v3-161"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 223000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g072": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2778,10 +2778,10 @@
    "v3-007",
    "v3-021"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 224000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g073": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2790,10 +2790,10 @@
    "v3-064",
    "v3-142"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 225000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g074": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -2802,10 +2802,10 @@
    "v3-303",
    "v3-022"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 226000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g075": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2814,10 +2814,10 @@
    "v3-004",
    "v3-350"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 227000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g076": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2826,10 +2826,10 @@
    "v3-304",
    "v3-317"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 228000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g077": {
   "theme": "Vol. 3 · Warm earth tones",
@@ -2838,10 +2838,10 @@
    "v3-113",
    "v3-111"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 229000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g078": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2850,10 +2850,10 @@
    "v3-328",
    "v3-381"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 230000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g079": {
   "theme": "Vol. 3 · Warm earth tones",
@@ -2862,10 +2862,10 @@
    "v3-080",
    "v3-196"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 231000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g080": {
   "theme": "Vol. 3 · Warm earth tones",
@@ -2874,10 +2874,10 @@
    "v3-332",
    "v3-378"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 232000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g081": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2886,10 +2886,10 @@
    "v3-335",
    "v3-237"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 233000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g082": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2898,10 +2898,10 @@
    "v3-114",
    "v3-336"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 234000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g083": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2910,10 +2910,10 @@
    "v3-038",
    "v3-281"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 235000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g084": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2922,10 +2922,10 @@
    "v3-244",
    "v3-267"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 236000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g085": {
   "theme": "Vol. 3 · Dark interiors",
@@ -2934,10 +2934,10 @@
    "v3-195",
    "v3-280"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 237000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g086": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2946,22 +2946,22 @@
    "v3-056",
    "v3-053"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 238000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g087": {
   "theme": "Vol. 3 · Soft neutral tones",
   "photos": [
    "v3-306",
-   "v3-054",
-   "v3-020"
+   "v3-020",
+   "v3-054"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 239000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g088": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2970,10 +2970,10 @@
    "v3-089",
    "v3-085"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 240000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g089": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -2982,22 +2982,22 @@
    "v3-138",
    "v3-320"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 241000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g090": {
   "theme": "Vol. 3 · Soft neutral tones",
   "photos": [
    "v3-073",
-   "v3-339",
-   "v3-197"
+   "v3-197",
+   "v3-339"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 242000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g091": {
   "theme": "Vol. 3 · Greenery",
@@ -3006,10 +3006,10 @@
    "v3-289",
    "v3-144"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 243000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g092": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3018,10 +3018,10 @@
    "v3-270",
    "v3-152"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 244000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g093": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3030,10 +3030,10 @@
    "v3-189",
    "v3-251"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 245000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g094": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3042,10 +3042,10 @@
    "v3-184",
    "v3-011"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 246000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g095": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3054,10 +3054,10 @@
    "v3-134",
    "v3-250"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 247000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g096": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3066,10 +3066,10 @@
    "v3-088",
    "v3-032"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 248000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g097": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -3078,10 +3078,10 @@
    "v3-030",
    "v3-188"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 249000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g098": {
   "theme": "Vol. 3 · Blue and cool tones",
@@ -3090,10 +3090,10 @@
    "v3-371",
    "v3-232"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 250000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g099": {
   "theme": "Vol. 3 · Bright and pale",
@@ -3102,10 +3102,10 @@
    "v3-171",
    "v3-164"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 251000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g100": {
   "theme": "Vol. 3 · Bright and pale",
@@ -3114,10 +3114,10 @@
    "v3-169",
    "v3-325"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 252000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g101": {
   "theme": "Vol. 3 · Bright and pale",
@@ -3126,10 +3126,10 @@
    "v3-369",
    "v3-170"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 253000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g102": {
   "theme": "Vol. 3 · Bright and pale",
@@ -3138,22 +3138,22 @@
    "v3-036",
    "v3-231"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 254000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g103": {
   "theme": "Vol. 3 · Soft neutral tones",
   "photos": [
-   "v3-165",
    "v3-162",
+   "v3-165",
    "v3-366"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 255000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g104": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3162,10 +3162,10 @@
    "v3-355",
    "v3-159"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 256000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g105": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3174,10 +3174,10 @@
    "v3-071",
    "v3-072"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 257000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g106": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3186,10 +3186,10 @@
    "v3-100",
    "v3-316"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 258000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g107": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3198,10 +3198,10 @@
    "v3-363",
    "v3-220"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 259000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g108": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3210,10 +3210,10 @@
    "v3-341",
    "v3-278"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 260000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g109": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3222,10 +3222,10 @@
    "v3-094",
    "v3-090"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 261000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g110": {
   "theme": "Vol. 3 · Dark interiors",
@@ -3234,10 +3234,10 @@
    "v3-043",
    "v3-229"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 262000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g111": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3246,10 +3246,10 @@
    "v3-354",
    "v3-123"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 263000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g112": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3258,10 +3258,10 @@
    "v3-344",
    "v3-313"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 264000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g113": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3270,10 +3270,10 @@
    "v3-070",
    "v3-041"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 265000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g114": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3282,10 +3282,10 @@
    "v3-172",
    "v3-263"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 266000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g115": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3294,10 +3294,10 @@
    "v3-016",
    "v3-259"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 267000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g116": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3306,22 +3306,22 @@
    "v3-104",
    "v3-210"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 268000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g117": {
   "theme": "Vol. 3 · Soft neutral tones",
   "photos": [
-   "v3-010",
    "v3-214",
+   "v3-010",
    "v3-061"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 269000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g118": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3330,10 +3330,10 @@
    "v3-252",
    "v3-258"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 270000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g119": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3342,10 +3342,10 @@
    "v3-040",
    "v3-187"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 271000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g120": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3354,10 +3354,10 @@
    "v3-028",
    "v3-105"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 272000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g121": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3366,10 +3366,10 @@
    "v3-175",
    "v3-380"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 273000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g122": {
   "theme": "Vol. 3 · Bright and pale",
@@ -3378,10 +3378,10 @@
    "v3-240",
    "v3-176"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 274000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g123": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3390,10 +3390,10 @@
    "v3-167",
    "v3-264"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 275000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g124": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3402,10 +3402,10 @@
    "v3-337",
    "v3-034"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 276000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g125": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3414,10 +3414,10 @@
    "v3-163",
    "v3-226"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 277000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g126": {
   "theme": "Vol. 3 · Soft neutral tones",
@@ -3426,10 +3426,10 @@
    "v3-112",
    "v3-024"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 278000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  },
  "groups/v3g127": {
   "theme": "Vol. 3 · Warm earth tones",
@@ -3438,9 +3438,9 @@
    "v3-296",
    "v3-243"
   ],
-  "status": "pending",
+  "status": "approved",
   "note": "",
   "pos": 279000,
-  "updatedAt": "2026-12-07T12:30:36.644Z"
+  "updatedAt": "2026-12-07T12:36:00.000Z"
  }
 }
